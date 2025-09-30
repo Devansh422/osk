@@ -1,5 +1,4 @@
 import React from "react";
-import Footer from "../components/shared/Footer";
 import "./CommunityPage.css";
 import { ArrowDown } from "lucide-react";
 
@@ -26,7 +25,7 @@ const CommunityPage = () => {
           </p>
 
           <p>
-            To get started, browse through <a href="">Contribution Ideas</a> on
+            To get started, browse through <a href="https://github.com/Open-Source-Kashmir/osk/issues" target="_blank" rel="noreferrer">Contribution Ideas</a> on
             our GitHub and find something you feel comfortable contributing to.
           </p>
 
@@ -70,8 +69,7 @@ const CommunityPage = () => {
           </a>
         </section>
 
-        {/* Footer */}
-        <Footer />
+        {/* Footer handled by layout */}
       </div>
     </div>
   );

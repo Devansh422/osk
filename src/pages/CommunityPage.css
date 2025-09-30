@@ -39,10 +39,9 @@ body {
   background-color: #2563eb;
   color: white;
   padding: 0.85rem 2rem;
-  border-radius: 0.5rem;
+  border-radius: 16px;
   text-decoration: none;
   font-weight: bold;
-  box-shadow: 0 4px 10px rgba(37, 99, 235, 0.3);
   transition: transform 0.2s ease, background-color 0.2s ease;
 }
 
@@ -54,10 +53,10 @@ body {
 /* About Section */
 .community-about {
   max-width: 750px;
-  background: white;
-  padding: 2rem;
-  border-radius: 0.75rem;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  background: var(--surface);
+  padding: 24px;
+  border-radius: 16px;
+  border: 1px solid var(--border);
 }
 
 .community-about h3 {
@@ -100,9 +99,8 @@ body {
 
 .step-box {
   background: #dee1e4;
-  padding: 0.5rem 1rem; 
-  border-radius: 8px;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  padding: 8px 16px; 
+  border-radius: 12px;
   font-weight: 500;
   width: 100%;
   max-width: 300px;

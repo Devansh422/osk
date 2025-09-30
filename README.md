@@ -44,7 +44,7 @@ We welcome all contributions — code, documentation, design, and ideas.
 ---
 
 ## 🚀 Development Setup
-This project uses **React.js**.
+This project uses **React + Vite + React Router + Tailwind CSS**.
 
 1. Fork this repo 🍴  
 2. Clone your fork
@@ -57,6 +57,27 @@ This project uses **React.js**.
 4. Start development server
    ```bash
    npm run dev
+  ```
+
+5. Build for production
+  ```bash
+  npm run build
+  ```
+
+6. Preview the production build
+  ```bash
+  npm run preview
+  ```
+
+### App Structure
+
+- Home: `/`
+- Community: `/community`
+- Mentors: `/mentors`
+- Programs: `/programs` (LFX, GSoC, Outreachy, C4GT)
+- About: `/about`
+- Resources: `/resources`
+- 404: Any unknown route
 
 
 ## 🎯 Contribution Ideas
